@@ -1,0 +1,10 @@
+Welcome to the UNDP-Acc-Lab--Exploration-Sudan wiki!
+
+Exploration_ Technical Team:
+
+Wigdan Seedahmed: Team Lead and Software Architect 
+Isra Bashir: Software Developer and System Designer
+Islam Mohamed Ali: Data Scientist 
+Anjom Yagoup: Statistician  
+Nihal Ibrahim: Software Developer
+ 
