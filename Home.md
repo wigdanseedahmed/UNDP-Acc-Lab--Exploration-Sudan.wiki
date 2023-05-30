@@ -1,6 +1,6 @@
 Welcome to the UNDP-Acc-Lab--Exploration-Sudan wiki!
 
-Exploration_ Technical Team:
+Exploration_ Technical Team (software developed by):
 
 * Wigdan Seedahmed: Team Lead and Software Architect 
 * Isra Bashir: Software Developer and System Designer
